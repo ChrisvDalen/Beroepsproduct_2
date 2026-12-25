@@ -4,7 +4,7 @@ JavaFX desktop prototype.
 
 ## Requirements
 
-- Java 21
+- Java 25
 
 ## Build
 
